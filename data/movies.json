@@ -118,11 +118,18 @@
       "title": "Elsinore",
       "owner": "John",
       "releaseDate": "2026-12-11",
-      "domesticgross": 0,
-      "dailychange": 0,
+      "domesticgross": 11,
+      "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt37363222/",
-      "source": "boxofficemojo.com"
+      "source": "boxofficemojo.com",
+      "history": {
+        "2026-11-27": 8,
+        "2026-11-28": 9,
+        "2026-11-29": 10,
+        "2026-11-30": 11
+      },
+      "lastRevenueDate": "2026-11-30"
     },
     {
       "id": "the-friend-s-house-is-here",
@@ -642,5 +649,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-11-30T20:43:50.690Z"
+  "lastUpdated": "2026-12-02T05:19:02.358Z"
 }
