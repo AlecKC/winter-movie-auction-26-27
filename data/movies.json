@@ -30,60 +30,68 @@
       "title": "Flavia",
       "owner": "Alex",
       "releaseDate": "2026-12-04",
-      "domesticgross": 1,
+      "domesticgross": 3,
       "dailychange": 1,
       "point_cost": 2,
       "revenueurl": "https://www.boxofficemojo.com/title/tt11662534/",
       "source": "boxofficemojo.com",
       "history": {
-        "2026-12-04": 1
+        "2026-12-04": 1,
+        "2026-12-05": 2,
+        "2026-12-06": 3
       },
-      "lastRevenueDate": "2026-12-04"
+      "lastRevenueDate": "2026-12-06"
     },
     {
       "id": "the-gallerist",
       "title": "The Gallerist",
       "owner": "Cole",
       "releaseDate": "2026-12-04",
-      "domesticgross": 1,
+      "domesticgross": 3,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt34382912/",
       "source": "boxofficemojo.com",
       "history": {
-        "2026-12-04": 1
+        "2026-12-04": 1,
+        "2026-12-05": 2,
+        "2026-12-06": 3
       },
-      "lastRevenueDate": "2026-12-04"
+      "lastRevenueDate": "2026-12-06"
     },
     {
       "id": "violent-night-2",
       "title": "Violent Night 2",
       "owner": "Jordan",
       "releaseDate": "2026-12-04",
-      "domesticgross": 1,
+      "domesticgross": 3,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt32432428/",
       "source": "boxofficemojo.com",
       "history": {
-        "2026-12-04": 1
+        "2026-12-04": 1,
+        "2026-12-05": 2,
+        "2026-12-06": 3
       },
-      "lastRevenueDate": "2026-12-04"
+      "lastRevenueDate": "2026-12-06"
     },
     {
       "id": "behemoth",
       "title": "Behemoth!",
       "owner": "John",
       "releaseDate": "2026-12-04",
-      "domesticgross": 1,
+      "domesticgross": 3,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt36415529/",
       "source": "boxofficemojo.com",
       "history": {
-        "2026-12-04": 1
+        "2026-12-04": 1,
+        "2026-12-05": 2,
+        "2026-12-06": 3
       },
-      "lastRevenueDate": "2026-12-04"
+      "lastRevenueDate": "2026-12-06"
     },
     {
       "id": "josephine",
@@ -134,7 +142,7 @@
       "title": "Elsinore",
       "owner": "John",
       "releaseDate": "2026-12-11",
-      "domesticgross": 15,
+      "domesticgross": 17,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt37363222/",
@@ -147,9 +155,11 @@
         "2026-12-01": 12,
         "2026-12-02": 13,
         "2026-12-03": 14,
-        "2026-12-04": 15
+        "2026-12-04": 15,
+        "2026-12-05": 16,
+        "2026-12-06": 17
       },
-      "lastRevenueDate": "2026-12-04"
+      "lastRevenueDate": "2026-12-06"
     },
     {
       "id": "the-friend-s-house-is-here",
@@ -669,5 +679,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-06T16:45:59.430Z"
+  "lastUpdated": "2026-12-07T21:18:21.472Z"
 }
