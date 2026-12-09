@@ -31,7 +31,7 @@
       "owner": "Alex",
       "releaseDate": "2026-12-04",
       "domesticgross": 3,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 2,
       "revenueurl": "https://www.boxofficemojo.com/title/tt11662534/",
       "source": "boxofficemojo.com",
@@ -48,7 +48,7 @@
       "owner": "Cole",
       "releaseDate": "2026-12-04",
       "domesticgross": 3,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt34382912/",
       "source": "boxofficemojo.com",
@@ -64,7 +64,7 @@
       "title": "Violent Night 2",
       "owner": "Jordan",
       "releaseDate": "2026-12-04",
-      "domesticgross": 3,
+      "domesticgross": 5,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt32432428/",
@@ -72,16 +72,18 @@
       "history": {
         "2026-12-04": 1,
         "2026-12-05": 2,
-        "2026-12-06": 3
+        "2026-12-06": 3,
+        "2026-12-07": 4,
+        "2026-12-08": 5
       },
-      "lastRevenueDate": "2026-12-06"
+      "lastRevenueDate": "2026-12-08"
     },
     {
       "id": "behemoth",
       "title": "Behemoth!",
       "owner": "John",
       "releaseDate": "2026-12-04",
-      "domesticgross": 3,
+      "domesticgross": 5,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt36415529/",
@@ -89,9 +91,11 @@
       "history": {
         "2026-12-04": 1,
         "2026-12-05": 2,
-        "2026-12-06": 3
+        "2026-12-06": 3,
+        "2026-12-07": 4,
+        "2026-12-08": 5
       },
-      "lastRevenueDate": "2026-12-06"
+      "lastRevenueDate": "2026-12-08"
     },
     {
       "id": "josephine",
@@ -143,7 +147,7 @@
       "owner": "John",
       "releaseDate": "2026-12-11",
       "domesticgross": 17,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt37363222/",
       "source": "boxofficemojo.com",
@@ -679,5 +683,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-08T19:58:09.314Z"
+  "lastUpdated": "2026-12-09T23:00:20.475Z"
 }
