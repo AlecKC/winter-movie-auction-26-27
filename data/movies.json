@@ -30,34 +30,40 @@
       "title": "Flavia",
       "owner": "Alex",
       "releaseDate": "2026-12-04",
-      "domesticgross": 3,
-      "dailychange": 0,
+      "domesticgross": 6,
+      "dailychange": 1,
       "point_cost": 2,
       "revenueurl": "https://www.boxofficemojo.com/title/tt11662534/",
       "source": "boxofficemojo.com",
       "history": {
         "2026-12-04": 1,
         "2026-12-05": 2,
-        "2026-12-06": 3
+        "2026-12-06": 3,
+        "2026-12-07": 4,
+        "2026-12-08": 5,
+        "2026-12-09": 6
       },
-      "lastRevenueDate": "2026-12-06"
+      "lastRevenueDate": "2026-12-09"
     },
     {
       "id": "the-gallerist",
       "title": "The Gallerist",
       "owner": "Cole",
       "releaseDate": "2026-12-04",
-      "domesticgross": 3,
-      "dailychange": 0,
+      "domesticgross": 6,
+      "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt34382912/",
       "source": "boxofficemojo.com",
       "history": {
         "2026-12-04": 1,
         "2026-12-05": 2,
-        "2026-12-06": 3
+        "2026-12-06": 3,
+        "2026-12-07": 4,
+        "2026-12-08": 5,
+        "2026-12-09": 6
       },
-      "lastRevenueDate": "2026-12-06"
+      "lastRevenueDate": "2026-12-09"
     },
     {
       "id": "violent-night-2",
@@ -65,7 +71,7 @@
       "owner": "Jordan",
       "releaseDate": "2026-12-04",
       "domesticgross": 5,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt32432428/",
       "source": "boxofficemojo.com",
@@ -83,7 +89,7 @@
       "title": "Behemoth!",
       "owner": "John",
       "releaseDate": "2026-12-04",
-      "domesticgross": 5,
+      "domesticgross": 6,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt36415529/",
@@ -93,9 +99,10 @@
         "2026-12-05": 2,
         "2026-12-06": 3,
         "2026-12-07": 4,
-        "2026-12-08": 5
+        "2026-12-08": 5,
+        "2026-12-09": 6
       },
-      "lastRevenueDate": "2026-12-08"
+      "lastRevenueDate": "2026-12-09"
     },
     {
       "id": "josephine",
@@ -683,5 +690,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-09T23:00:20.475Z"
+  "lastUpdated": "2026-12-11T00:59:49.837Z"
 }
