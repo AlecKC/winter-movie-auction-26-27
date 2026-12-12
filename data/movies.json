@@ -70,8 +70,8 @@
       "title": "Violent Night 2",
       "owner": "Jordan",
       "releaseDate": "2026-12-04",
-      "domesticgross": 5,
-      "dailychange": 0,
+      "domesticgross": 7,
+      "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt32432428/",
       "source": "boxofficemojo.com",
@@ -80,9 +80,11 @@
         "2026-12-05": 2,
         "2026-12-06": 3,
         "2026-12-07": 4,
-        "2026-12-08": 5
+        "2026-12-08": 5,
+        "2026-12-09": 6,
+        "2026-12-10": 7
       },
-      "lastRevenueDate": "2026-12-08"
+      "lastRevenueDate": "2026-12-10"
     },
     {
       "id": "behemoth",
@@ -154,7 +156,7 @@
       "owner": "John",
       "releaseDate": "2026-12-11",
       "domesticgross": 21,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt37363222/",
       "source": "boxofficemojo.com",
@@ -694,5 +696,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-12T01:04:30.594Z"
+  "lastUpdated": "2026-12-12T23:37:43.313Z"
 }
