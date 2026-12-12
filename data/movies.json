@@ -31,7 +31,7 @@
       "owner": "Alex",
       "releaseDate": "2026-12-04",
       "domesticgross": 6,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 2,
       "revenueurl": "https://www.boxofficemojo.com/title/tt11662534/",
       "source": "boxofficemojo.com",
@@ -51,7 +51,7 @@
       "owner": "Cole",
       "releaseDate": "2026-12-04",
       "domesticgross": 6,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt34382912/",
       "source": "boxofficemojo.com",
@@ -90,7 +90,7 @@
       "owner": "John",
       "releaseDate": "2026-12-04",
       "domesticgross": 6,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt36415529/",
       "source": "boxofficemojo.com",
@@ -153,8 +153,8 @@
       "title": "Elsinore",
       "owner": "John",
       "releaseDate": "2026-12-11",
-      "domesticgross": 17,
-      "dailychange": 0,
+      "domesticgross": 21,
+      "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt37363222/",
       "source": "boxofficemojo.com",
@@ -168,9 +168,13 @@
         "2026-12-03": 14,
         "2026-12-04": 15,
         "2026-12-05": 16,
-        "2026-12-06": 17
+        "2026-12-06": 17,
+        "2026-12-07": 18,
+        "2026-12-08": 19,
+        "2026-12-09": 20,
+        "2026-12-10": 21
       },
-      "lastRevenueDate": "2026-12-06"
+      "lastRevenueDate": "2026-12-10"
     },
     {
       "id": "the-friend-s-house-is-here",
@@ -690,5 +694,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-11T00:59:49.837Z"
+  "lastUpdated": "2026-12-12T01:04:30.594Z"
 }
