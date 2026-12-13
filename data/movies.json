@@ -70,7 +70,7 @@
       "title": "Violent Night 2",
       "owner": "Jordan",
       "releaseDate": "2026-12-04",
-      "domesticgross": 7,
+      "domesticgross": 10,
       "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt32432428/",
@@ -82,9 +82,12 @@
         "2026-12-07": 4,
         "2026-12-08": 5,
         "2026-12-09": 6,
-        "2026-12-10": 7
+        "2026-12-10": 7,
+        "2026-12-11": 8,
+        "2026-12-12": 9,
+        "2026-12-13": 10
       },
-      "lastRevenueDate": "2026-12-10"
+      "lastRevenueDate": "2026-12-13"
     },
     {
       "id": "behemoth",
@@ -122,11 +125,17 @@
       "title": "Tender Loving Care",
       "owner": "Alec",
       "releaseDate": "2026-12-04",
-      "domesticgross": 0,
-      "dailychange": 0,
+      "domesticgross": 10,
+      "dailychange": 1,
       "point_cost": 1,
       "revenueurl": "https://www.boxofficemojo.com/title/tt35638092/",
-      "source": "boxofficemojo.com"
+      "source": "boxofficemojo.com",
+      "history": {
+        "2026-12-11": 8,
+        "2026-12-12": 9,
+        "2026-12-13": 10
+      },
+      "lastRevenueDate": "2026-12-13"
     },
     {
       "id": "george-michael-the-faith-tour",
@@ -696,5 +705,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-12T23:37:43.313Z"
+  "lastUpdated": "2026-12-13T23:25:50.626Z"
 }
