@@ -24,24 +24,39 @@ async function parseDataTables(url) {
   const $ = cheerio.load(html);
   const data = [];
 
-  $("table tbody tr").each((_, row) => {
-    const cells = $(row)
-      .find("td")
-      .map((_, td) => $(td).text().trim())
-      .get();
-  
-    data.push({
-      date: cells[0],
-      dow: cells[1],
-      rank: cells[2],
-      daily: cells[3],
-      percentYD: cells[4],
-      percentLW: cells[5],
-      theaters: cells[6], 
-      avg: cells[7],
-      toDate: cells[8],
-      day: cells[9],
+  $("table").each((_, table) => {
+    const rows = $(table).find("tr").toArray();
+    const headerIndex = rows.findIndex((row) => {
+      const headers = $(row)
+        .find("th,td")
+        .map((_, cell) => $(cell).text().replace(/\s+/g, " ").trim().toLowerCase())
+        .get();
+      return headers.includes("date") && headers.includes("daily") && headers.some((header) => header.startsWith("to date"));
     });
+
+    if (headerIndex < 0) return;
+
+    const headers = $(rows[headerIndex])
+      .find("th,td")
+      .map((_, cell) => $(cell).text().replace(/\s+/g, " ").trim().toLowerCase())
+      .get();
+    const dateIndex = headers.indexOf("date");
+    const dailyIndex = headers.indexOf("daily");
+    const toDateIndex = headers.findIndex((header) => header.startsWith("to date"));
+
+    for (const row of rows.slice(headerIndex + 1)) {
+      const cells = $(row)
+        .find("td,th")
+        .map((_, cell) => $(cell).text().replace(/\s+/g, " ").trim())
+        .get();
+
+      if (cells.length <= Math.max(dateIndex, dailyIndex, toDateIndex)) continue;
+      data.push({
+        date: cells[dateIndex],
+        daily: cells[dailyIndex],
+        toDate: cells[toDateIndex]
+      });
+    }
   });
 
   return data.filter((row) => row.date && row.toDate);
@@ -87,19 +102,25 @@ function releaseYear(movie) {
   return Number(String(movie.releaseDate || "").slice(0, 4)) || new Date().getFullYear();
 }
 
-function rowsToHistory(movie, rows) {
+function rowsToRevenue(movie, rows) {
   const fallbackYear = releaseYear(movie);
   const history = {};
+  const domesticDaily = [];
 
   for (const row of rows) {
     const date = normalizeTableDate(row.date, fallbackYear);
+    const daily = parseMoney(row.daily);
     const cumulative = parseMoney(row.toDate);
 
-    if (!date || date < REVENUE_START || date > REVENUE_CUTOFF || cumulative === null) continue;
-    history[date] = cumulative;
+    if (!date || date < REVENUE_START || date > REVENUE_CUTOFF) continue;
+    if (cumulative !== null) history[date] = cumulative;
+    if (daily !== null) domesticDaily.push({ date, value: daily });
   }
 
-  return Object.fromEntries(Object.entries(history).sort(([a], [b]) => a.localeCompare(b)));
+  return {
+    history: Object.fromEntries(Object.entries(history).sort(([a], [b]) => a.localeCompare(b))),
+    domesticDaily: domesticDaily.sort((a, b) => a.date.localeCompare(b.date))
+  };
 }
 
 async function fetchMovieHistory(movie) {
@@ -114,16 +135,20 @@ async function fetchMovieHistory(movie) {
     if (!response.ok) throw new Error(`${url}: ${response.status} ${response.statusText}`);
 
     const $ = cheerio.load(await response.text());
+    const domesticReleaseLink = $('a[href^="/release/"]')
+      .filter((_, link) => /^Domestic(?:\b|\s*\()/i.test($(link).text().trim()))
+      .first();
     const domesticTable = $("h3")
-      .filter((_, heading) => $(heading).text().trim() === "Domestic")
+      .filter((_, heading) => /^Domestic\b/i.test($(heading).text().trim()))
       .first()
       .next("table");
-    const releasePath = domesticTable.find('a[href^="/release/"]').first().attr("href");
+    const releasePath = domesticReleaseLink.attr("href")
+      || domesticTable.find('a[href^="/release/"]').first().attr("href");
     if (!releasePath) return null;
     dailyUrl = new URL(releasePath, parsedUrl.origin).toString();
   }
 
-  return rowsToHistory(movie, await parseDataTables(dailyUrl));
+  return rowsToRevenue(movie, await parseDataTables(dailyUrl));
 }
 
 const data = JSON.parse(await fs.readFile(DATA_PATH, "utf8"));
@@ -154,22 +179,24 @@ let updatedCount = 0;
 
 for (const movie of data.movies) {
   const previousGross = domesticGross(movie);
-  const history = await fetchMovieHistory(movie);
+  const revenue = await fetchMovieHistory(movie);
 
-  if (!history || !Object.keys(history).length) {
+  if (!revenue || !Object.keys(revenue.history).length) {
     movie.dailychange = 0;
     continue;
   }
 
-  const historyEntries = Object.entries(history).sort(([a], [b]) => a.localeCompare(b));
+  const historyEntries = Object.entries(revenue.history).sort(([a], [b]) => a.localeCompare(b));
   const [latestDate, nextGross] = historyEntries.at(-1);
   const priorEntry = historyEntries.at(-2);
   const priorGross = priorEntry ? priorEntry[1] : previousGross;
+  const latestDaily = revenue.domesticDaily.findLast((entry) => entry.date === latestDate);
 
   movie.domesticgross = nextGross;
-  movie.dailychange = nextGross - priorGross;
+  movie.dailychange = latestDaily?.value ?? nextGross - priorGross;
   movie.source = new URL(revenueUrl(movie)).hostname.replace(/^www\./, "");
-  movie.history = history;
+  movie.history = revenue.history;
+  movie.domesticDaily = revenue.domesticDaily;
   movie.lastRevenueDate = latestDate;
   updatedCount += 1;
 }
