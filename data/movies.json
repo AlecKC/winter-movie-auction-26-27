@@ -50,8 +50,8 @@
       "title": "The Gallerist",
       "owner": "Cole",
       "releaseDate": "2026-12-04",
-      "domesticgross": 6,
-      "dailychange": 0,
+      "domesticgross": 7,
+      "dailychange": 1,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/title/tt34382912/",
       "source": "boxofficemojo.com",
@@ -61,9 +61,10 @@
         "2026-12-06": 3,
         "2026-12-07": 4,
         "2026-12-08": 5,
-        "2026-12-09": 6
+        "2026-12-09": 6,
+        "2026-12-10": 7
       },
-      "lastRevenueDate": "2026-12-09"
+      "lastRevenueDate": "2026-12-10"
     },
     {
       "id": "violent-night-2",
@@ -126,7 +127,7 @@
       "owner": "Alec",
       "releaseDate": "2026-12-04",
       "domesticgross": 10,
-      "dailychange": 1,
+      "dailychange": 0,
       "point_cost": 1,
       "revenueurl": "https://www.boxofficemojo.com/title/tt35638092/",
       "source": "boxofficemojo.com",
@@ -153,11 +154,17 @@
       "title": "Zero A.D.: The Birth of Christ",
       "owner": "John",
       "releaseDate": "2026-12-11",
-      "domesticgross": 0,
-      "dailychange": 0,
+      "domesticgross": 3,
+      "dailychange": 1,
       "point_cost": 1,
       "revenueurl": "https://www.boxofficemojo.com/title/tt34491649/",
-      "source": "boxofficemojo.com"
+      "source": "boxofficemojo.com",
+      "history": {
+        "2026-12-11": 1,
+        "2026-12-12": 2,
+        "2026-12-13": 3
+      },
+      "lastRevenueDate": "2026-12-13"
     },
     {
       "id": "elsinore",
@@ -705,5 +712,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-13T23:25:50.626Z"
+  "lastUpdated": "2026-12-14T17:28:21.552Z"
 }
