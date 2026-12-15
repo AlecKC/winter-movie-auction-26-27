@@ -1041,9 +1041,9 @@
       "players": {
         "Alec": 1119778,
         "Alex": 134387,
-        "John": 13522393,
-        "Jordan": 11135640,
-        "Cole": 321145,
+        "John": 13535047,
+        "Jordan": 11133535,
+        "Cole": 324541,
         "Daniel": 0,
         "Brett": 0,
         "Matt": 0,
@@ -1052,14 +1052,14 @@
       "movies": {
         "fauzi": 0,
         "flavia": 134387,
-        "the-gallerist": 321145,
-        "violent-night-2": 11135640,
-        "behemoth": 4416488,
+        "the-gallerist": 324541,
+        "violent-night-2": 11133535,
+        "behemoth": 4418267,
         "josephine": 0,
         "tender-loving-care": 22914,
         "george-michael-the-faith-tour": 1096864,
         "zero-a-d-the-birth-of-christ": 6382060,
-        "elsinore": 2723845,
+        "elsinore": 2734720,
         "the-friend-s-house-is-here": 0,
         "avengers-doomsday": 0,
         "dune-part-three": 0,
@@ -1108,16 +1108,16 @@
         "the-chosen-crucifixion": 0,
         "the-exorcist-martyrs": 0
       },
-      "total": 26233343
+      "total": 26247288
     },
     {
       "date": "2026-12-12",
       "players": {
         "Alec": 1746481,
         "Alex": 135909,
-        "John": 18275653,
-        "Jordan": 12675640,
-        "Cole": 321145,
+        "John": 18306037,
+        "Jordan": 12674305,
+        "Cole": 328908,
         "Daniel": 0,
         "Brett": 0,
         "Matt": 0,
@@ -1126,14 +1126,14 @@
       "movies": {
         "fauzi": 0,
         "flavia": 135909,
-        "the-gallerist": 321145,
-        "violent-night-2": 12675640,
-        "behemoth": 4918488,
+        "the-gallerist": 328908,
+        "violent-night-2": 12674305,
+        "behemoth": 4923602,
         "josephine": 0,
         "tender-loving-care": 36590,
         "george-michael-the-faith-tour": 1709891,
         "zero-a-d-the-birth-of-christ": 10383320,
-        "elsinore": 2973845,
+        "elsinore": 2999115,
         "the-friend-s-house-is-here": 0,
         "avengers-doomsday": 0,
         "dune-part-three": 0,
@@ -1182,16 +1182,16 @@
         "the-chosen-crucifixion": 0,
         "the-exorcist-martyrs": 0
       },
-      "total": 33154828
+      "total": 33191640
     },
     {
       "date": "2026-12-13",
       "players": {
-        "Alec": 2186541,
-        "Alex": 137015,
-        "John": 22459800,
-        "Jordan": 13675640,
-        "Cole": 321145,
+        "Alec": 2307122,
+        "Alex": 137063,
+        "John": 22952222,
+        "Jordan": 13728780,
+        "Cole": 332180,
         "Daniel": 0,
         "Brett": 0,
         "Matt": 0,
@@ -1199,15 +1199,15 @@
       },
       "movies": {
         "fauzi": 0,
-        "flavia": 137015,
-        "the-gallerist": 321145,
-        "violent-night-2": 13675640,
-        "behemoth": 5261488,
+        "flavia": 137063,
+        "the-gallerist": 332180,
+        "violent-night-2": 13728780,
+        "behemoth": 5292999,
         "josephine": 0,
-        "tender-loving-care": 47531,
-        "george-michael-the-faith-tour": 2139010,
-        "zero-a-d-the-birth-of-christ": 14024467,
-        "elsinore": 3173845,
+        "tender-loving-care": 46709,
+        "george-michael-the-faith-tour": 2260413,
+        "zero-a-d-the-birth-of-christ": 14436128,
+        "elsinore": 3223095,
         "the-friend-s-house-is-here": 0,
         "avengers-doomsday": 0,
         "dune-part-three": 0,
@@ -1256,16 +1256,16 @@
         "the-chosen-crucifixion": 0,
         "the-exorcist-martyrs": 0
       },
-      "total": 38780141
+      "total": 39457367
     },
     {
       "date": "2027-03-29",
       "players": {
-        "Alec": 2186541,
-        "Alex": 137015,
-        "John": 22459800,
-        "Jordan": 13675640,
-        "Cole": 321145,
+        "Alec": 2307122,
+        "Alex": 137063,
+        "John": 22952222,
+        "Jordan": 13728780,
+        "Cole": 332180,
         "Daniel": 0,
         "Brett": 0,
         "Matt": 0,
@@ -1273,15 +1273,15 @@
       },
       "movies": {
         "fauzi": 0,
-        "flavia": 137015,
-        "the-gallerist": 321145,
-        "violent-night-2": 13675640,
-        "behemoth": 5261488,
+        "flavia": 137063,
+        "the-gallerist": 332180,
+        "violent-night-2": 13728780,
+        "behemoth": 5292999,
         "josephine": 0,
-        "tender-loving-care": 47531,
-        "george-michael-the-faith-tour": 2139010,
-        "zero-a-d-the-birth-of-christ": 14024467,
-        "elsinore": 3173845,
+        "tender-loving-care": 46709,
+        "george-michael-the-faith-tour": 2260413,
+        "zero-a-d-the-birth-of-christ": 14436128,
+        "elsinore": 3223095,
         "the-friend-s-house-is-here": 0,
         "avengers-doomsday": 0,
         "dune-part-three": 0,
@@ -1330,7 +1330,7 @@
         "the-chosen-crucifixion": 0,
         "the-exorcist-martyrs": 0
       },
-      "total": 38780141
+      "total": 39457367
     }
   ]
 }
