@@ -30,8 +30,8 @@
       "title": "Flavia",
       "owner": "Alex",
       "releaseDate": "2026-12-04",
-      "domesticgross": 137063,
-      "dailychange": 1154,
+      "domesticgross": 137710,
+      "dailychange": 647,
       "point_cost": 2,
       "revenueurl": "https://www.boxofficemojo.com/release/rl3697312001/",
       "source": "boxofficemojo.com",
@@ -45,9 +45,10 @@
         "2026-12-10": 133654,
         "2026-12-11": 134387,
         "2026-12-12": 135909,
-        "2026-12-13": 137063
+        "2026-12-13": 137063,
+        "2026-12-14": 137710
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-12-04",
@@ -88,6 +89,10 @@
         {
           "date": "2026-12-13",
           "value": 1154
+        },
+        {
+          "date": "2026-12-14",
+          "value": 647
         }
       ]
     },
@@ -96,8 +101,8 @@
       "title": "The Gallerist",
       "owner": "Cole",
       "releaseDate": "2026-12-04",
-      "domesticgross": 332180,
-      "dailychange": 3272,
+      "domesticgross": 334144,
+      "dailychange": 1964,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/release/rl3628892417/",
       "source": "boxofficemojo.com",
@@ -111,9 +116,10 @@
         "2026-12-10": 321145,
         "2026-12-11": 324541,
         "2026-12-12": 328908,
-        "2026-12-13": 332180
+        "2026-12-13": 332180,
+        "2026-12-14": 334144
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-12-04",
@@ -154,6 +160,10 @@
         {
           "date": "2026-12-13",
           "value": 3272
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1964
         }
       ]
     },
@@ -162,8 +172,8 @@
       "title": "Violent Night 2",
       "owner": "Jordan",
       "releaseDate": "2026-12-04",
-      "domesticgross": 13728780,
-      "dailychange": 1054475,
+      "domesticgross": 14074625,
+      "dailychange": 345845,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/release/rl4006379521/",
       "source": "boxofficemojo.com",
@@ -177,9 +187,10 @@
         "2026-12-10": 10175640,
         "2026-12-11": 11133535,
         "2026-12-12": 12674305,
-        "2026-12-13": 13728780
+        "2026-12-13": 13728780,
+        "2026-12-14": 14074625
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-12-04",
@@ -220,6 +231,10 @@
         {
           "date": "2026-12-13",
           "value": 1054475
+        },
+        {
+          "date": "2026-12-14",
+          "value": 345845
         }
       ]
     },
@@ -228,8 +243,8 @@
       "title": "Behemoth!",
       "owner": "John",
       "releaseDate": "2026-12-04",
-      "domesticgross": 5292999,
-      "dailychange": 369397,
+      "domesticgross": 5463800,
+      "dailychange": 170801,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/release/rl1958641665/",
       "source": "boxofficemojo.com",
@@ -243,9 +258,10 @@
         "2026-12-10": 4036488,
         "2026-12-11": 4418267,
         "2026-12-12": 4923602,
-        "2026-12-13": 5292999
+        "2026-12-13": 5292999,
+        "2026-12-14": 5463800
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-12-04",
@@ -286,6 +302,10 @@
         {
           "date": "2026-12-13",
           "value": 369397
+        },
+        {
+          "date": "2026-12-14",
+          "value": 170801
         }
       ]
     },
@@ -305,17 +325,18 @@
       "title": "Tender Loving Care",
       "owner": "Alec",
       "releaseDate": "2026-12-04",
-      "domesticgross": 46709,
-      "dailychange": 10119,
+      "domesticgross": 49713,
+      "dailychange": 3004,
       "point_cost": 1,
       "revenueurl": "https://www.boxofficemojo.com/release/rl3394011393/",
       "source": "boxofficemojo.com",
       "history": {
         "2026-12-11": 22914,
         "2026-12-12": 36590,
-        "2026-12-13": 46709
+        "2026-12-13": 46709,
+        "2026-12-14": 49713
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-12-11",
@@ -328,6 +349,10 @@
         {
           "date": "2026-12-13",
           "value": 10119
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3004
         }
       ]
     },
@@ -336,15 +361,16 @@
       "title": "George Michael: The Faith Tour",
       "owner": "Alec",
       "releaseDate": "2026-12-11",
-      "domesticgross": 2260413,
-      "dailychange": 550522,
+      "domesticgross": 2475245,
+      "dailychange": 214832,
       "point_cost": 1,
       "revenueurl": "https://www.boxofficemojo.com/release/rl2655682817/",
       "source": "boxofficemojo.com",
       "history": {
         "2026-12-11": 1096864,
         "2026-12-12": 1709891,
-        "2026-12-13": 2260413
+        "2026-12-13": 2260413,
+        "2026-12-14": 2475245
       },
       "domesticDaily": [
         {
@@ -358,26 +384,31 @@
         {
           "date": "2026-12-13",
           "value": 550522
+        },
+        {
+          "date": "2026-12-14",
+          "value": 214832
         }
       ],
-      "lastRevenueDate": "2026-12-13"
+      "lastRevenueDate": "2026-12-14"
     },
     {
       "id": "zero-a-d-the-birth-of-christ",
       "title": "Zero A.D.: The Birth of Christ",
       "owner": "John",
       "releaseDate": "2026-12-11",
-      "domesticgross": 14436128,
-      "dailychange": 4052808,
+      "domesticgross": 15737013,
+      "dailychange": 1300885,
       "point_cost": 1,
       "revenueurl": "https://www.boxofficemojo.com/release/rl3135209473/",
       "source": "boxofficemojo.com",
       "history": {
         "2026-12-11": 6382060,
         "2026-12-12": 10383320,
-        "2026-12-13": 14436128
+        "2026-12-13": 14436128,
+        "2026-12-14": 15737013
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-12-11",
@@ -390,6 +421,10 @@
         {
           "date": "2026-12-13",
           "value": 4052808
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1300885
         }
       ]
     },
@@ -398,8 +433,8 @@
       "title": "Elsinore",
       "owner": "John",
       "releaseDate": "2026-12-11",
-      "domesticgross": 3223095,
-      "dailychange": 223980,
+      "domesticgross": 3327855,
+      "dailychange": 104760,
       "point_cost": 3,
       "revenueurl": "https://www.boxofficemojo.com/release/rl2789441793",
       "source": "boxofficemojo.com",
@@ -420,9 +455,10 @@
         "2026-12-10": 2523845,
         "2026-12-11": 2734720,
         "2026-12-12": 2999115,
-        "2026-12-13": 3223095
+        "2026-12-13": 3223095,
+        "2026-12-14": 3327855
       },
-      "lastRevenueDate": "2026-12-13",
+      "lastRevenueDate": "2026-12-14",
       "domesticDaily": [
         {
           "date": "2026-11-27",
@@ -491,6 +527,10 @@
         {
           "date": "2026-12-13",
           "value": 223980
+        },
+        {
+          "date": "2026-12-14",
+          "value": 104760
         }
       ]
     },
@@ -1012,5 +1052,5 @@
       "source": "boxofficemojo.com"
     }
   ],
-  "lastUpdated": "2026-12-15T04:22:50.633Z"
+  "lastUpdated": "2026-12-16T03:24:44.937Z"
 }
